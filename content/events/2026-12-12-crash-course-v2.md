@@ -1,5 +1,5 @@
 +++
-title       = "Crash Course"
+title       = "Crash Course with RLCC"
 description = "@V2_, Rotterdam. Technologies of Solidarity"
 
 location    = "[V2_Lab for the Unstable Media, Eendrachtsstraat 10 Rotterdam, NL](https://www.openstreetmap.org/node/6766334767)"
@@ -12,6 +12,12 @@ links = """
   ### [» More info](https://v2.nl/events/crash-course-in-internet-society-technologies-of-solidarity/)
 """
 +++
+
+## Program
+
+- 19:00 – 20:00h – Keynote Marleen Stikker, Q&A
+- 20:15 – 21:15h – BYOW presentations
+- 21:25 – 23:00h – Rotterdam Live Coders
 
 ## About
 
